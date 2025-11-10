@@ -17,7 +17,7 @@ pip install aiogram python-dotenv pytz openpyxl
 > При желании сформируйте `requirements.txt` командой `pip freeze > requirements.txt`.
 
 ## 3. Настройте переменные окружения
-Создайте файл `.env` в директории `tasks_for_team` со следующим содержимым:
+Скопируйте файл `.env.example` в `.env` в директории `tasks_for_team` и заполните значения:
 ```
 BOT_TOKEN=ВАШ_TELEGRAM_BOT_TOKEN
 DEFAULT_TZ=Europe/Moscow
